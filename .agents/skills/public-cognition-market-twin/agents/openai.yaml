@@ -1,0 +1,3 @@
+display_name: Public Cognition Market Twin
+short_description: Simulate public investor reasoning and verify market theses.
+default_prompt: Use this skill to distill a public-content cognitive model from Twitter/X, Reddit, or articles, then apply it to source-backed finance research with bottleneck mapping, debate synthesis, evidence grading, and ranked next checks.
